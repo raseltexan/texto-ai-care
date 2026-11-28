@@ -1,12 +1,9 @@
----
-permalink: /privacy-policy/
----
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – Texto AI Care</title>
+<title>Texto AI Care</title>
 <link rel="icon" href="https://raseltexan.github.io/texto-ai-care/assets/icon-256x256.png">
 <style>
 :root{--ink:#1d2433;--mute:#5b6577;--line:#e5e9f0;--bg:#f5f7fb;--brand:#2563eb;--brand2:#1e40af}
@@ -23,11 +20,16 @@ nav{display:flex;gap:6px;align-items:center}
 nav a{color:var(--mute);font-size:15px;font-weight:500;padding:8px 12px;border-radius:8px}
 nav a:hover{background:var(--bg);color:var(--ink);text-decoration:none}
 nav a.on{background:#e8efff;color:var(--brand2)}
+.hero{padding-top:28px}
+.banner{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 8px 30px rgba(30,64,175,.12)}
 main{margin-top:28px;margin-bottom:48px}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:40px 44px}
 .card h1{font-size:32px;line-height:1.2;margin:0 0 16px;letter-spacing:-.02em}
 .card h2{font-size:20px;margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--line)}
 .lead{color:var(--mute);font-size:17px}
+.card ul{padding-left:22px}
+.btn{display:inline-block;background:var(--brand);color:#fff!important;padding:10px 18px;border-radius:9px;font-weight:600}
+.btn:hover{background:var(--brand2);text-decoration:none}
 .foot{border-top:1px solid var(--line);background:#fff;color:var(--mute);font-size:14px}
 .foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}
 @media(max-width:640px){.card{padding:24px 20px}.bar{height:auto;padding:10px 20px;flex-wrap:wrap;gap:6px}.card h1{font-size:26px}}
@@ -43,44 +45,36 @@ main{margin-top:28px;margin-bottom:48px}
     </a>
     <nav>
       <a href="https://raseltexan.github.io/texto-ai-care/">Home</a>
-      <a class="on" href="https://raseltexan.github.io/texto-ai-care/privacy-policy/">Privacy Policy</a>
+      <a href="https://raseltexan.github.io/texto-ai-care/privacy-policy/">Privacy Policy</a>
+      <a href="https://github.com/raseltexan/texto-ai-care">GitHub</a>
     </nav>
   </div>
 </header>
 
+<section class="hero"><div class="wrap">
+  <img class="banner" src="https://raseltexan.github.io/texto-ai-care/assets/banner-1544x500.png" alt="Texto AI Care">
+</div></section>
+
 <main class="wrap">
   <article class="card">
-    <h1>Privacy Policy – Texto AI Care</h1>
-    <p class="lead">Texto AI Care is a WordPress plugin by Texan Agency (<a href="https://texan.agency/">https://texan.agency/</a>). This page explains what data the plugin sends to services we run, and when.</p>
+    <h1>Texto AI Care</h1>
+    <p class="lead">Uptime, security and SEO monitoring for WordPress that detects backdoor PHP code and hidden plugins, with a built-in AI assistant. <strong>Nothing changes on your site without your approval.</strong></p>
+    <p>Version 1.0.0 · Requires WordPress 5.8+ · PHP 7.4+ · GPL v2 or later</p>
 
-    <h2>1. Nothing is sent until you use a feature</h2>
-    <p>Monitoring, security scans, SEO tools and Safe Updates run on your own site and send nothing to us.</p>
+    <h2>What it does</h2>
+    <ul>
+      <li><strong>Uptime monitoring</strong> with alerts when your site goes down.</li>
+      <li><strong>Security scan</strong> that looks for backdoor PHP code, suspicious files and hidden plugins.</li>
+      <li><strong>Speed (PageSpeed) checks</strong> with clear fixes.</li>
+      <li><strong>SEO tools</strong> for titles, descriptions, sitemap and more.</li>
+      <li><strong>Safe Updates</strong> with a backup and one-click rollback.</li>
+      <li><strong>WooCommerce checks</strong> for common store problems.</li>
+      <li><strong>AI assistant</strong> that drafts posts and products, and can hand a chat over to human support.</li>
+    </ul>
 
-    <h2>2. AI features (chat, error explainer, SEO text, post and product drafts)</h2>
-    <p>When you use them, the plugin sends to our AI gateway (hosted on Cloudflare Workers): the last chat messages you typed, the title and an excerpt of the post, product or term you asked about, a redacted excerpt of your PHP error log (error explainer only), basic site context (WordPress and PHP version, theme name, whether WooCommerce is active) and your site address. The gateway forwards the request to the Google Gemini API. We keep only a per-site daily request counter. We do not store your messages.</p>
-
-    <h2>3. Performance (PageSpeed) scan</h2>
-    <p>We send your site address and device type (desktop or mobile) to our PageSpeed gateway, which calls Google PageSpeed Insights. Results are cached for a short time.</p>
-
-    <h2>4. Human support chat</h2>
-    <p>Only when you ask for a human: your messages in that conversation, your WordPress user name and email, your site address, WordPress, PHP, theme and plugin versions, and the names of your active plugins are sent to our support relay and delivered to our team through Telegram. Conversations are kept for 7 days and then deleted.</p>
-
-    <h2>5. WordPress.org</h2>
-    <p>The integrity check downloads official file checksums from WordPress.org. Only plugin name and version are sent.</p>
-
-    <h2>6. Optional services you switch on yourself</h2>
-    <p>WPScan, Telegram Bot API, Twilio, or your own Google or Anthropic key. These are contacted only if you enter credentials in Settings, and then data goes directly to that provider under its own policy.</p>
-
-    <h2>7. Third parties</h2>
-    <p>Google (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>), Cloudflare (<a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>), Telegram (<a href="https://telegram.org/privacy">https://telegram.org/privacy</a>).</p>
-
-    <h2>8. Your choices</h2>
-    <p>Do not use the AI, PageSpeed or support features and nothing is sent. You can deactivate or delete the plugin at any time; deleting it removes its settings and logs from your site.</p>
-
-    <h2>9. Contact</h2>
-    <p>Questions or deletion requests: <a href="mailto:mytexanagency@gmail.com">mytexanagency@gmail.com</a></p>
-
-    <p><em>Last updated: 28 November 2026</em></p>
+    <h2>Privacy</h2>
+    <p>Read exactly what is sent, and when, in the <a href="https://raseltexan.github.io/texto-ai-care/privacy-policy/">Privacy Policy</a>.</p>
+    <p><a class="btn" href="https://github.com/raseltexan/texto-ai-care">View on GitHub</a></p>
   </article>
 </main>
 
