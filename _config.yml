@@ -1,7 +1,4 @@
-theme: jekyll-theme-minimal
 title: Texto AI Care
-plugins:
-  - jekyll-relative-links
-relative_links:
-  enabled: true
-  collections: false
+description: Uptime, security and SEO monitoring for WordPress.
+baseurl: /texto-ai-care
+url: https://raseltexan.github.io
