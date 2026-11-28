@@ -1,0 +1,7 @@
+theme: jekyll-theme-minimal
+title: Texto AI Care
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
